@@ -16,13 +16,14 @@ from azure.mgmt.compute import ComputeManagementClient
 from azure.mgmt.network import NetworkManagementClient
 from azure.mgmt.resource.resources import ResourceManagementClient
 
-RESOURCE_GROUP = "rg-pipeline"
-LOCATION = "westus"
-VM_NAME = "pipeline-vm"
-VM_SIZE = "Standard_B2pts_v2"
+RESOURCE_GROUP = "The_Birds_Nest"
+LOCATION = "westus" 
+VM_NAME = "airflow-vm" 
+VM_SIZE = "Standard_B2as_v2"
 
-REPO_URL = "https://github.com/Shikhar-55/earthquake_medallion_pipeline.git"
-REPO_SUBDIR = "pipeline"               # folder inside the repo that has bronze.py etc.
+
+REPO_URL = "https://github.com/jefferson-lund/the_birds_nest.git"
+REPO_SUBDISR = "pipeline"               # folder inside the repo that has bronze.py etc.
 
 logging.getLogger("azure").setLevel(logging.WARNING)   # hide the Azure SDK's HTTP chatter in task logs
 
